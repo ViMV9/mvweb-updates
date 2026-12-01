@@ -1,16 +1,16 @@
 {
   "name": "mvweb-site-optimizer",
-  "version": "1.1.5",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.5.zip",
+  "version": "1.1.6",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.6.zip",
   "requires": "6.4",
-  "tested": "7.1.4",
+  "tested": "7.1.5",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-site-optimizer",
   "details_url": "https://mvweb.ru/plugins/mvweb-site-optimizer",
-  "last_updated": "2026-11-23 05:51:43",
+  "last_updated": "2026-12-01 10:56:06",
   "sections": {
-    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Автоматический alt у картинок: на страницах разделов, категорий и в лентах картинка без описания, которая не прикреплена к записи, получала название случайной записи со страницы. Теперь такой картинке чужое название не подставляется.\n</li></ul>"
+    "changelog": "<h4>Добавлено</h4>\n<ul>\n<li>Защита каталога WooCommerce от выгрузки. Новый переключатель на вкладке «Безопасность», блок «REST API». Если он включён, посетители и покупатели, даже после входа, не получают список товаров с ценами через технический адрес сайта /wp-json/, и сторонняя программа не выгрузит каталог за несколько запросов. Страницы товаров, корзина и оформление заказа работают как раньше. Не включайте его, если на страницах сайта стоят блоки WooCommerce «Все товары» или фильтры по цене и атрибутам: с ним они перестанут работать.\n</li></ul>"
   }
 }
