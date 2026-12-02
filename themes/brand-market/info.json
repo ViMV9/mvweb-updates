@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.28",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.28.zip",
+  "version": "1.1.29",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.29.zip",
   "requires": "7.0",
   "tested": "7.1.5",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-01 11:33:28",
+  "last_updated": "2026-12-02 17:53:08",
   "sections": {
-    "changelog": "<p>Оформление заказа надёжнее, а сайтом удобнее пользоваться с клавиатуры.</p>\n<h4>Исправлено</h4>\n<ul>\n<li>На странице «Заказ принят» покупатель всегда видит инструкции по оплате, например реквизиты для перевода.\n</li>\n<li>Количество товара на карточке меняется кнопками «+» и «−» при любых настройках магазина.\n</li>\n<li>Ссылка «Все адреса» в подвале больше не ведёт на ту же страницу.\n</li>\n<li>С клавиатуры удобнее работать с вопросами и ответами и листать ленты: фокус больше не теряется.\n</li></ul>"
+    "changelog": "<p>Оптовые цены и промокоды работают вместе: покупатель вводит код и получает нужную цену.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Несколько оптовых цен: «Опт», «Опт-1», «Опт-2» и так далее, каждая от своего количества товара.\n</li>\n<li>Промокод, который даёт оптовую цену при любом количестве.\n</li>\n<li>В корзине видно, сколько покупатель экономит.\n</li>\n<li>На странице оформления можно ввести промокод.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления в боковой корзине, оформлении заказа и настройщике.\n</li></ul>"
   }
 }
