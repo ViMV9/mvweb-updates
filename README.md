@@ -60,7 +60,7 @@
 
 | Тема | Версия | Описание |
 |:-----|:------:|:---------|
-| [**Brand Market**](#-brand-market) | ![v1.1.31](https://img.shields.io/badge/v1.1.31-793ea4?style=flat-square) | Светлая фотографичная тема для небольшого интернет-магазина: конструктор страниц, каталог, корзина и личный кабинет |
+| [**Brand Market**](#-brand-market) | ![v1.1.32](https://img.shields.io/badge/v1.1.32-793ea4?style=flat-square) | Светлая фотографичная тема для небольшого интернет-магазина: конструктор страниц, каталог, корзина и личный кабинет |
 | [**Journal**](#-journal) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-793ea4?style=flat-square) | Тема журнала для сайта с полезными статьями и множеством рубрик: удобное чтение, оглавление, «Самое читаемое», подписка |
 
 ---
@@ -1183,7 +1183,7 @@
 > Светлая фотографичная тема для небольшого интернет-магазина: фото главнее текста, мягкая форма, скупой акцент. Страницы собираются из готовых блоков, каталог работает на WooCommerce или без него.
 
 <table>
-<tr><td><strong>Версия</strong></td><td>1.1.31</td></tr>
+<tr><td><strong>Версия</strong></td><td>1.1.32</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
 <tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.5</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-latest.zip"><strong>brand-market-latest.zip</strong></a></td></tr>
@@ -1191,7 +1191,7 @@
 
 ### Возможности
 
-- **Конструктор страниц** &mdash; 38 блоков, у каждого несколько видов: слайдер предложений, баннеры, ленты товаров, категории, статьи, преимущества, отзывы, вопросы и ответы, прайс, форма заявки, подписка
+- **Конструктор страниц** &mdash; 41 блок, у каждого несколько видов: слайдер предложений, баннеры, ленты товаров, категории, статьи, преимущества, отзывы, вопросы и ответы, прайс, форма заявки, подписка
 - **Готовые наборы страниц** &mdash; Главная магазина, главная статейного сайта, страница услуги, «О компании», «Контакты»
 - **Каталог** &mdash; на WooCommerce или на своём типе записей: фильтры, виды «Карточки» и «Таблица», розничная и оптовая цена, заказ в один клик
 - **Магазин целиком** &mdash; корзина, оформление заказа, личный кабинет, избранное, сравнение, боковая корзина
@@ -1207,7 +1207,8 @@
 
 | Версия | Скачать |
 |:-------|:--------|
-| 1.1.31 (последняя) | [brand-market-1.1.31.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.31.zip) |
+| 1.1.32 (последняя) | [brand-market-1.1.32.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.32.zip) |
+| 1.1.31 | [brand-market-1.1.31.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.31.zip) |
 | 1.1.30 | [brand-market-1.1.30.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.30.zip) |
 | 1.1.29 | [brand-market-1.1.29.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.29.zip) |
 | 1.1.28 | [brand-market-1.1.28.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.28.zip) |
