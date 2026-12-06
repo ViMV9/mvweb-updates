@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.31",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.31.zip",
+  "version": "1.1.32",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.32.zip",
   "requires": "7.0",
   "tested": "7.1.5",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-04 14:53:46",
+  "last_updated": "2026-12-06 13:08:53",
   "sections": {
-    "changelog": "<p>Сайт открывается быстрее, а кнопки мессенджеров ведут в чат.</p>\n<h4>Исправлено</h4>\n<ul>\n<li>Страницы сайта, админка и настройщик открываются быстрее.\n</li>\n<li>Кнопки мессенджеров и QR-код открывают чат, даже если вместо ссылки вписан номер телефона или имя в Telegram.\n</li></ul>"
+    "changelog": "<p>Страницы собираются из блоков гибче, а шапка и мобильное меню стали аккуратнее.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Раздел услуг можно собрать из блоков конструктора, а в текст добавить вопросы и ответы с раскрытием.\n</li>\n<li>Обычная страница может получить блоки конструктора под своим текстом.\n</li>\n<li>Новый блок с призывом оставить отзыв на Яндекс Картах, в Google и 2ГИС.\n</li>\n<li>Для телефона можно задать свой, короткий текст объявления над шапкой.\n</li>\n<li>Контакты в мобильном меню стали аккуратнее и компактнее.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
