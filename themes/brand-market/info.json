@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.36",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.36.zip",
+  "version": "1.1.37",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.37.zip",
   "requires": "7.0",
   "tested": "7.1.5",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-07 12:35:33",
+  "last_updated": "2026-12-07 13:04:21",
   "sections": {
-    "changelog": "<p>Готовые палитры выглядят чище и дороже.</p>\n<h4>Изменено</h4>\n<ul>\n<li>Светлые подложки блоков стали спокойными и чистыми в каждой палитре.\n</li>\n<li>Глубокие цвета, от сливы и бордо до изумруда, дополнены тёплым тоном шампани.\n</li>\n<li>Яркие палитры получили свежие светлые оттенки под иконками и метками.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Поиск в шапке открывается поверх боковой колонки.\n</li></ul>"
+    "changelog": "<p>Блог на главной странице стал живее.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Статьи в рубриках блога могут плавно двигаться вбок, каждая рубрика в своём темпе.\n</li>\n<li>Случайные статьи: при каждой загрузке страницы посетитель видит новую подборку.\n</li>\n<li>Подрубрики в блоке рубрик можно скрыть, чтобы остались только статьи.\n</li></ul>"
   }
 }
