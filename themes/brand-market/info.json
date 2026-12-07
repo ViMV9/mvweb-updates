@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.34",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.34.zip",
+  "version": "1.1.35",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.35.zip",
   "requires": "7.0",
   "tested": "7.1.5",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-07 11:13:44",
+  "last_updated": "2026-12-07 12:03:27",
   "sections": {
-    "changelog": "<p>Больше готовых палитр: проще подобрать цвета под свой бренд и нишу.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Новые палитры: от оранжевой и лаймовой до пудровой, сливовой и строгой графитовой.\n</li>\n<li>У каждой новой палитры есть светлая и тёмная схема, текст хорошо читается в обеих.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Плитки рубрик блога стали спокойнее и гармонично смотрятся с любым цветом сайта.\n</li>\n<li>Рубрики без картинок показаны компактными карточками со значком.\n</li></ul>"
+    "changelog": "<p>Блог удобнее читать, а на ваши соцсети проще подписаться.</p>\n<h4>Изменено</h4>\n<ul>\n<li>Блок «Подписка» оформлен заново: у каждой соцсети своя узнаваемая карточка, два вида на выбор.\n</li>\n<li>Статья начинается с заголовка во всю ширину, дата и время чтения стоят под ним.\n</li>\n<li>В рубрике блога можно показать только её подрубрики или убрать этот ряд совсем.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Описание автора выводится с абзацами и ссылками.\n</li>\n<li>Поиск и кнопка мобильного меню хорошо видны в любой шапке.\n</li>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
