@@ -1,16 +1,16 @@
 {
   "name": "mvweb-faq",
-  "version": "1.1.0",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-faq/mvweb-faq-1.1.0.zip",
+  "version": "1.1.1",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-faq/mvweb-faq-1.1.1.zip",
   "requires": "6.4",
-  "tested": "7.1.3",
+  "tested": "7.1.5",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-faq",
   "details_url": "https://mvweb.ru/plugins/mvweb-faq",
-  "last_updated": "2026-10-08 05:26:36",
+  "last_updated": "2026-12-07 16:57:07",
   "sections": {
-    "changelog": "<h4>Added</h4>\n<ul>\n<li>Accordion icon choice: ten presets (plus to minus, plus to cross, chevrons, arrows, triangles). Each icon turns when an answer opens.\n</li>\n<li>Icon button: optional circle, square or rounded square background behind the icon, with its own background color.\n</li></ul>\n<h4>Changed</h4>\n<ul>\n<li>General tab: design options are grouped in one \"Design\" block — theme styles toggle, icon, button shape, colors, then fonts. Open/close options live in a separate \"Behavior\" block.\n</li></ul>\n<h4>Fixed</h4>\n<ul>\n<li>Turning on \"Use theme styles\" no longer resets the icon color and font settings to defaults on save.\n</li></ul>"
+    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Кавычки, квадратные скобки и знак «&amp;» в вопросе попадают в разметку для поисковиков обычными символами, а не служебным кодом.\n</li>\n<li>Вопрос, который начинается с кавычки, больше не пропадает со страницы и из разметки.\n</li>\n<li>Визуальный редактор больше не портит вопросы с кавычками и квадратными скобками при вставке и сохранении записи.\n</li>\n<li>Вопрос со знаком «&lt;», добавленный кнопкой «FAQ» в режиме «Текст», больше не пропадает.\n</li>\n<li>Пункты списка и строки ответа в разметке для поисковиков больше не склеиваются в одно слово.\n</li></ul>"
   }
 }
