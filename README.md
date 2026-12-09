@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#%EF%B8%8F-плагины"><img src="https://img.shields.io/badge/плагины-25-793ea4?style=for-the-badge" alt="Плагины"></a>
+  <a href="#%EF%B8%8F-плагины"><img src="https://img.shields.io/badge/плагины-26-793ea4?style=for-the-badge" alt="Плагины"></a>
   <a href="#-темы"><img src="https://img.shields.io/badge/темы-2-793ea4?style=for-the-badge" alt="Темы"></a>
   <a href="https://mvweb.ru"><img src="https://img.shields.io/badge/сайт-mvweb.ru-14161b?style=for-the-badge" alt="Сайт"></a>
   <img src="https://img.shields.io/badge/WordPress-проверено_7.1+-21759b?style=for-the-badge&logo=wordpress&logoColor=white" alt="Проверено на WordPress 7.1+">
@@ -54,6 +54,7 @@
 | [**Media Control**](#-mvweb-media-control) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-793ea4?style=flat-square) | Контроль медиатеки: лишние размеры, WebP, очистка старых файлов и поиск неиспользуемых картинок |
 | [**Browser Push**](#-mvweb-browser-push) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-793ea4?style=flat-square) | Push-уведомления сотрудникам магазина о новых заказах WooCommerce прямо в браузере |
 | [**Backup**](#-mvweb-backup) | ![v1.1.0](https://img.shields.io/badge/v1.1.0-793ea4?style=flat-square) | Бэкап сайта в приватный репозиторий GitHub и восстановление из него на том же или новом домене |
+| [**SEO**](#-mvweb-seo) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-793ea4?style=flat-square) | SEO-плагин: заголовки и описания, индексация, соцсети, разметка, карта сайта, крошки, редиректы, IndexNow, перенос из Yoast SEO |
 
 
 ## &#127912; Темы
@@ -1177,6 +1178,38 @@
 |:-------|:--------|
 | 1.1.0 (последняя) | [mvweb-backup-1.1.0.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-backup/mvweb-backup-1.1.0.zip) |
 | 1.0.0 | [mvweb-backup-1.0.0.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-backup/mvweb-backup-1.0.0.zip) |
+
+</details>
+
+
+## &#128270; MVweb SEO
+
+> SEO-плагин для любого сайта на WordPress: заголовки и описания по шаблонам, управление индексацией, карточки соцсетей, разметка schema.org, карта сайта, хлебные крошки, редиректы и IndexNow. Переносит настройки и данные из Yoast SEO.
+
+<table>
+<tr><td><strong>Версия</strong></td><td>1.0.1</td></tr>
+<tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.5</td></tr>
+<tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-seo/mvweb-seo-latest.zip"><strong>mvweb-seo-latest.zip</strong></a></td></tr>
+</table>
+
+### Возможности
+
+- **Заголовки и описания** &mdash; шаблоны для каждого типа записей, таксономий и архивов, переменные, превью поиска и счётчики длины в редакторе
+- **Индексация** &mdash; noindex, canonical, мета-тег robots, правила robots.txt, карта сайта с картинками
+- **Соцсети и разметка** &mdash; карточки Open Graph и X, данные для Slack, граф schema.org: сайт, страница, статья, автор, организация, местный бизнес
+- **Хлебные крошки** &mdash; функция, шорткод и блок, та же цепочка в разметке
+- **Редиректы и IndexNow** &mdash; менеджер правил, автоматические редиректы при смене адреса, отправка изменений в поисковики, чистка обхода
+- **Инструменты** &mdash; колонки и фильтры в списке записей, массовая правка, экспорт и импорт настроек
+- **Переход с Yoast SEO** &mdash; перенос настроек и данных записей, совместимость с кодом тем и плагинов
+- **Мультиязычность** &mdash; английский и русский (i18n ready)
+
+<details>
+<summary><strong>Все релизы</strong></summary>
+
+| Версия | Скачать |
+|:-------|:--------|
+| 1.0.1 (последняя) | [mvweb-seo-1.0.1.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-seo/mvweb-seo-1.0.1.zip) |
 
 </details>
 
