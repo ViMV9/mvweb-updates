@@ -1,7 +1,7 @@
 {
   "name": "mvweb-price-importer",
-  "version": "1.6.1",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.1.zip",
+  "version": "1.6.2",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.2.zip",
   "requires": "6.4",
   "tested": "7.1.5",
   "requires_php": "8.0",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-price-importer",
   "details_url": "https://mvweb.ru/plugins/mvweb-price-importer",
-  "last_updated": "2026-12-10 04:44:27",
+  "last_updated": "2026-12-10 09:40:45",
   "sections": {
-    "changelog": "<h4>Добавлено</h4>\n<ul>\n<li>Автоматическое закрытие забытых заказов для источника «Прайс-лист». В блоке «Прайс-лист» можно выбрать срок: 1, 3, 5 или 7 суток. Заказ, который дольше этого срока стоит в статусе «Обработка», переходит в «Выполнен». Срок считается с момента перехода заказа в «Обработку», поэтому заказ, оплаченный позже, не закроется сразу после оплаты. Покупатель письма не получает, в заметке к заказу видно, что статус сменился автоматически. Нужно, если менеджер ведёт продажи в своей программе и не закрывает заказы на сайте: открытый заказ при каждом импорте уменьшает остаток, и проданный товар списывался дважды.\n</li></ul>"
+    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Закрытие прайс-листа: если защита не включилась, подсказка называет обе возможные причины. Первая — файл отдаёт напрямую nginx, который стоит перед Apache. Вторая — для сайта отключён .htaccess. Раньше на таком хостинге плагин ошибочно сообщал, что .htaccess отключён. На вкладке «Справка» добавлен ответ, как быть в этом случае.\n</li></ul>"
   }
 }
