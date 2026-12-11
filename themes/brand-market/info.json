@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.37",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.37.zip",
+  "version": "1.1.38",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.38.zip",
   "requires": "7.0",
   "tested": "7.1.5",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-07 13:04:21",
+  "last_updated": "2026-12-11 13:33:44",
   "sections": {
-    "changelog": "<p>Блог на главной странице стал живее.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Статьи в рубриках блога могут плавно двигаться вбок, каждая рубрика в своём темпе.\n</li>\n<li>Случайные статьи: при каждой загрузке страницы посетитель видит новую подборку.\n</li>\n<li>Подрубрики в блоке рубрик можно скрыть, чтобы остались только статьи.\n</li></ul>"
+    "changelog": "<p>Кнопка у адреса в шапке стала гибче.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Кнопка «Подробнее» под адресом в шапке может вести на любую страницу, например «Как до нас добраться».\n</li></ul>"
   }
 }
