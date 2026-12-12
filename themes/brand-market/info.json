@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.39",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.39.zip",
+  "version": "1.1.40",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.40.zip",
   "requires": "7.0",
   "tested": "7.1.5",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-12 07:20:41",
+  "last_updated": "2026-12-12 09:31:16",
   "sections": {
-    "changelog": "<p>Страница общих вопросов и ответов.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Отдельная страница «Вопросы и ответы» для общих вопросов посетителей, с ответами и письмом спросившему.\n</li>\n<li>Длинный список вопросов разбит на страницы и подгружается кнопкой «Показать ещё вопросы».\n</li>\n<li>Ссылка в письме спросившему всегда ведёт к ответу, даже когда новые вопросы сдвинули его на следующие страницы.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Конструктор блоков страницы в админке оформлен в цветах студии.\n</li></ul>"
+    "changelog": "<p>Аккуратнее форма заявки.</p>\n<h4>Изменено</h4>\n<ul>\n<li>Блок «Форма заявки» стал аккуратнее: текст начинается вровень с формой, примечание стоит в плашке со значком и не сдвигает текст на телефоне.\n</li>\n<li>У блока «Форма заявки» остался один вид, «Карточка». Блоки с другими видами показываются карточкой, тексты и форма сохраняются.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
