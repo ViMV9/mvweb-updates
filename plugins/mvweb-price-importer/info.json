@@ -1,16 +1,16 @@
 {
   "name": "mvweb-price-importer",
-  "version": "1.6.2",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.2.zip",
+  "version": "1.6.3",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.3.zip",
   "requires": "6.4",
-  "tested": "7.1.5",
+  "tested": "7.2",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-price-importer",
   "details_url": "https://mvweb.ru/plugins/mvweb-price-importer",
-  "last_updated": "2026-12-10 09:40:45",
+  "last_updated": "2026-12-14 18:30:20",
   "sections": {
-    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Закрытие прайс-листа: если защита не включилась, подсказка называет обе возможные причины. Первая — файл отдаёт напрямую nginx, который стоит перед Apache. Вторая — для сайта отключён .htaccess. Раньше на таком хостинге плагин ошибочно сообщал, что .htaccess отключён. На вкладке «Справка» добавлен ответ, как быть в этом случае.\n</li></ul>"
+    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Источник «Прайс-лист»: товар из заказа, который закрыли во время импорта, больше не возвращается в продажу. Прайс-лист скачан до закрытия заказа и ещё учитывает этот товар, поэтому заказ держит свой остаток до конца импорта. Раньше часть таких товаров снова появлялась в наличии, и их могли заказать второй раз.\n</li></ul>"
   }
 }
