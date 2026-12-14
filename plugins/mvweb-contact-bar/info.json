@@ -1,7 +1,7 @@
 {
   "name": "mvweb-contact-bar",
-  "version": "1.0.8",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.8.zip",
+  "version": "1.0.9",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.9.zip",
   "requires": "6.4",
   "tested": "7.1",
   "requires_php": "8.0",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-contact-bar",
   "details_url": "https://mvweb.ru/plugins/mvweb-contact-bar",
-  "last_updated": "2026-09-14 11:15:20",
+  "last_updated": "2026-12-14 09:19:46",
   "sections": {
-    "changelog": "<h4>Added</h4>\n<ul>\n<li>License client (`includes/class-mvweb-license.php`): the license key is passed to the updates gateway, and the settings page is closed if the key is revoked or issued to another domain; the site itself keeps working</li>\n<li>`Tested up to: 7.1` in the plugin header</li>\n</ul>\n<h4>Changed</h4>\n<ul>\n<li>A fresh install now starts with a single sample branch instead of two</li>\n<li>Updated the bundled MVweb Admin UI Kit and MVweb Hub menu (with its Russian translation) to the latest version</li>\n</ul>"
+    "changelog": "<h4>Добавлено</h4>\n<ul>\n<li>Филиалу можно указать город: на сайте с выбором города панель показывает филиалы выбранного города и филиалы без города; если для города нет своих филиалов, показываются все\n</li>\n<li>WhatsApp принимает имя пользователя: из него получается ссылка на чат\n</li>\n<li>Telegram принимает пригласительный код вида +AbCd… без адреса t.me\n</li>\n<li>Если «Отображаемый текст» пуст, в окне выбора филиала показывается номер или @имя из ссылки; после смены номера подпись меняется вместе с ним\n</li>\n<li>После сохранения появляется предупреждение, если значение контакта не похоже ни на номер, ни на имя, ни на ссылку; оно не исчезает само\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Новое оформление экранов настроек в цветах студии\n</li>\n<li>Обновлены встроенные меню MVweb Hub и клиент лицензии\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Telegram по номеру телефона открывает чат: раньше получалась ссылка, которая никуда не вела\n</li>\n<li>Viber по номеру открывает чат на всех устройствах: знак «+» в ссылке больше не теряется\n</li>\n<li>Номер в форме 8 XXX XXX-XX-XX понимается как российский +7, 8 0XX XXX-XX-XX — как белорусский +375, префикс 00 — как международный\n</li>\n<li>Ссылки Viber, SMS и Telegram-приложения больше не открывают пустую вкладку браузера\n</li>\n<li>Ранее сохранённые ссылки Telegram и Viber по номеру исправляются на сайте без повторного сохранения\n</li>\n<li>Номер, скопированный из мессенджера или документа с неразрывными пробелами и дефисами, распознаётся как номер\n</li>\n<li>Описание плагина в каталоге MVweb Hub показывается на русском на русскоязычном сайте\n</li>\n<li>Ссылка на соцсеть без https:// (например vk.com/имя) больше не превращается в адрес с повторённым доменом\n</li></ul>"
   }
 }
