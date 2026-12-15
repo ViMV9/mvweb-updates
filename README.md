@@ -61,7 +61,7 @@
 
 | Тема | Версия | Описание |
 |:-----|:------:|:---------|
-| [**Brand Market**](#-brand-market) | ![v1.1.42](https://img.shields.io/badge/v1.1.42-793ea4?style=flat-square) | Светлая фотографичная тема для небольшого интернет-магазина: конструктор страниц, каталог, корзина и личный кабинет |
+| [**Brand Market**](#-brand-market) | ![v1.1.43](https://img.shields.io/badge/v1.1.43-793ea4?style=flat-square) | Светлая фотографичная тема для небольшого интернет-магазина: конструктор страниц, каталог, корзина и личный кабинет |
 | [**Journal**](#-journal) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-793ea4?style=flat-square) | Тема журнала для сайта с полезными статьями и множеством рубрик: удобное чтение, оглавление, «Самое читаемое», подписка |
 
 ---
@@ -1230,7 +1230,7 @@
 > Светлая фотографичная тема для небольшого интернет-магазина: фото главнее текста, мягкая форма, скупой акцент. Страницы собираются из готовых блоков, каталог работает на WooCommerce или без него.
 
 <table>
-<tr><td><strong>Версия</strong></td><td>1.1.42</td></tr>
+<tr><td><strong>Версия</strong></td><td>1.1.43</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
 <tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-latest.zip"><strong>brand-market-latest.zip</strong></a></td></tr>
@@ -1254,7 +1254,8 @@
 
 | Версия | Скачать |
 |:-------|:--------|
-| 1.1.42 (последняя) | [brand-market-1.1.42.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.42.zip) |
+| 1.1.43 (последняя) | [brand-market-1.1.43.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.43.zip) |
+| 1.1.42 | [brand-market-1.1.42.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.42.zip) |
 | 1.1.41 | [brand-market-1.1.41.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.41.zip) |
 | 1.1.40 | [brand-market-1.1.40.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.40.zip) |
 | 1.1.39 | [brand-market-1.1.39.zip](https://github.com/ViMV9/mvweb-updates/raw/main/themes/brand-market/brand-market-1.1.39.zip) |
