@@ -1,16 +1,16 @@
 {
   "name": "mvweb-smart-search",
-  "version": "1.6.25",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-smart-search/mvweb-smart-search-1.6.25.zip",
+  "version": "1.6.26",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-smart-search/mvweb-smart-search-1.6.26.zip",
   "requires": "6.4",
-  "tested": "7.1.5",
+  "tested": "7.2",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-smart-search",
   "details_url": "https://mvweb.ru/plugins/mvweb-smart-search",
-  "last_updated": "2026-12-01 10:07:57",
+  "last_updated": "2026-12-16 07:40:32",
   "sections": {
-    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>В Safari список живого поиска больше не уходит под галерею на странице товара и под другие прокручиваемые и закреплённые блоки страницы.\n</li></ul>"
+    "changelog": "<h4>Добавлено</h4>\n<ul>\n<li>Быстрые запросы под строкой поиска: кнопки с готовыми запросами, которые вы задаёте в настройках оформления. Клик вписывает запрос в поле и сразу показывает результаты. Кнопки выводятся у строки поиска, вставленной шорткодом с параметром chips=\"1\", или через тему.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Новое оформление экранов настроек в цветах студии.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Виджет «запросы без результатов» на главной странице админки: длинный запрос без пробелов переносится и больше не выходит за край виджета.\n</li></ul>"
   }
 }
