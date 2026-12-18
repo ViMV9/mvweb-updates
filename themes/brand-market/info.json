@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.47",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.47.zip",
+  "version": "1.1.48",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.48.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-18 10:15:37",
+  "last_updated": "2026-12-18 13:52:38",
   "sections": {
-    "changelog": "<p>Шапка на телефоне помогает быстрее найти вас.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Значок «Адрес» рядом с логотипом открывает окно «Как нас найти»: адрес, маршрут, ссылка на карту и сама карта. Если в городе несколько адресов, в окне их список со статусом «Открыто».\n</li>\n<li>В плитках контактов у адреса появилась кнопка маршрута. Её вид можно выбрать: кнопка, круглая кнопка или ссылка.\n</li></ul>"
+    "changelog": "<p>Каталог и поиск удобнее с телефона, форма заявки аккуратнее.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Поле поиска в мобильном меню.\n</li>\n<li>Значок «Каталог» в шапке на телефоне: каталог открывается во весь экран, сначала разделы, затем подразделы.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Каталог на компьютере умещается в экран: подразделы нижних разделов всегда на виду, длинные списки свёрнуты.\n</li>\n<li>Вступительный текст формы заявки можно оформить: абзацы, жирный текст, списки и ссылки.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
