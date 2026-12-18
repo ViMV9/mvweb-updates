@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.49",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.49.zip",
+  "version": "1.1.50",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.50.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-18 17:50:49",
+  "last_updated": "2026-12-18 19:53:09",
   "sections": {
-    "changelog": "<p>Страницы разделов услуг стали аккуратнее.</p>\n<h4>Изменено</h4>\n<ul>\n<li>Фразы в начале раздела услуг стоят на общей плашке: на компьютере в строку от левого края, на телефоне столбиком.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
+    "changelog": "<p>Видео на сайте выглядят аккуратнее и не замедляют страницу.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Видео стоят обложками и загружаются по нажатию: страница с видео открывается так же быстро, как с картинками.\n</li>\n<li>Две новые галереи видео: ролик открывается в окне, видео листаются стрелками.\n</li>\n<li>Последние видео канала YouTube или Rutube можно показать на сайте без ручного добавления.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Ширину строки поиска в полосе меню можно настроить.\n</li></ul>"
   }
 }
