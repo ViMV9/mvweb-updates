@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.48",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.48.zip",
+  "version": "1.1.49",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.49.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-18 13:52:38",
+  "last_updated": "2026-12-18 17:50:49",
   "sections": {
-    "changelog": "<p>Каталог и поиск удобнее с телефона, форма заявки аккуратнее.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Поле поиска в мобильном меню.\n</li>\n<li>Значок «Каталог» в шапке на телефоне: каталог открывается во весь экран, сначала разделы, затем подразделы.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Каталог на компьютере умещается в экран: подразделы нижних разделов всегда на виду, длинные списки свёрнуты.\n</li>\n<li>Вступительный текст формы заявки можно оформить: абзацы, жирный текст, списки и ссылки.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
+    "changelog": "<p>Страницы разделов услуг стали аккуратнее.</p>\n<h4>Изменено</h4>\n<ul>\n<li>Фразы в начале раздела услуг стоят на общей плашке: на компьютере в строку от левого края, на телефоне столбиком.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
