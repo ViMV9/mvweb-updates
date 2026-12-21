@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.50",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.50.zip",
+  "version": "1.1.51",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.51.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-18 19:53:09",
+  "last_updated": "2026-12-21 09:34:21",
   "sections": {
-    "changelog": "<p>Видео на сайте выглядят аккуратнее и не замедляют страницу.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Видео стоят обложками и загружаются по нажатию: страница с видео открывается так же быстро, как с картинками.\n</li>\n<li>Две новые галереи видео: ролик открывается в окне, видео листаются стрелками.\n</li>\n<li>Последние видео канала YouTube или Rutube можно показать на сайте без ручного добавления.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Ширину строки поиска в полосе меню можно настроить.\n</li></ul>"
+    "changelog": "<p>Видео, формы заявки и страница услуги стали гибче.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>В блоке «Видео» ссылка «Все видео» и выбор формата видео из канала: 16:9 или 9:16.\n</li>\n<li>В формы заявки можно вставить код формы другого сервиса, например Битрикс24 или amoCRM.\n</li>\n<li>На странице услуги можно выбрать, что показывает вкладка «Контакты».\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Блоки под списком услуг стоят рядом с колонкой виджетов.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
