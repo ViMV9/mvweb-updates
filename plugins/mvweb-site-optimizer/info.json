@@ -1,16 +1,16 @@
 {
   "name": "mvweb-site-optimizer",
-  "version": "1.1.8",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.8.zip",
+  "version": "1.1.9",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.9.zip",
   "requires": "6.4",
-  "tested": "7.1.5",
+  "tested": "7.2",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-site-optimizer",
   "details_url": "https://mvweb.ru/plugins/mvweb-site-optimizer",
-  "last_updated": "2026-12-09 09:03:56",
+  "last_updated": "2026-12-22 12:35:47",
   "sections": {
-    "changelog": "<h4>Изменено</h4>\n<ul>\n<li>«Запрет обновлений» стал «Запретом автообновлений»: ядро WordPress, плагины и темы больше не обновляются сами, но уведомления о новых версиях и кнопки «Обновить» в админке остаются. Администратор видит доступные обновления и ставит их вручную, когда решит. Сделанные раньше настройки сохраняются.\n</li>\n<li>При включённом запрете автообновлений WordPress снова сообщает о новых версиях по почте, а переводы обновляются сами, как в обычном WordPress. Если письма не нужны, включите «Отключить email-уведомления об обновлениях» в том же блоке.\n</li>\n<li>Новое оформление экранов настроек в цветах студии.\n</li></ul>"
+    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Запрет REST API для гостей больше не мешает плагинам и темам MVweb. У посетителей снова работают подсказки поиска, заказ в один клик, сравнение, избранное, карта объектов и приём сообщений из Telegram.\n</li></ul>\n<h4>Безопасность</h4>\n<ul>\n<li>Запрет REST API для гостей закрывает и список разделов API сайта: раньше его можно было открыть по нестандартному адресу.\n</li></ul>"
   }
 }
