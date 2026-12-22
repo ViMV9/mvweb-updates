@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.53",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.53.zip",
+  "version": "1.1.54",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.54.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-22 09:44:02",
+  "last_updated": "2026-12-22 15:01:23",
   "sections": {
-    "changelog": "<p>Покупать с телефона удобнее: поиск прямо в магазине и компактные товары в таблице.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Строка поиска на главной странице магазина для телефона.\n</li>\n<li>В виде «Таблица» на телефоне цена, количество и кнопка корзины стоят в одной строке.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>На плитке розничной цены больше нет диапазона количества: со скольких штук действует опт, видно на оптовой плитке.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Кнопка «Наверх» больше не прячется под панелью контактов MVweb Contact Bar.\n</li>\n<li>Мелкие исправления.\n</li></ul>"
+    "changelog": "<p>В наборе значков появились животные.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Значки животных для блоков и меню: корова, лиса, медведь, сова, черепаха, бабочка и другие.\n</li></ul>"
   }
 }
