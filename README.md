@@ -34,7 +34,7 @@
 | [**Price Table**](#-mvweb-price-table) | ![v1.3.2](https://img.shields.io/badge/v1.3.2-793ea4?style=flat-square) | Прайс-калькулятор с интеграцией Google Sheets и Яндекс Диска |
 | [**Data Export**](#-mvweb-data-export) | ![v1.0.8](https://img.shields.io/badge/v1.0.8-793ea4?style=flat-square) | Экспорт записей, страниц, CPT и WooCommerce в CSV/TXT + прайс-лист для клиентов |
 | [**Child Pages**](#-mvweb-child-pages) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-793ea4?style=flat-square) | Вывод дочерних страниц по шорткоду |
-| [**Contact Bar**](#-mvweb-contact-bar) | ![v1.0.10](https://img.shields.io/badge/v1.0.10-793ea4?style=flat-square) | Плавающая контактная панель в стиле Liquid Glass |
+| [**Contact Bar**](#-mvweb-contact-bar) | ![v1.0.11](https://img.shields.io/badge/v1.0.11-793ea4?style=flat-square) | Плавающая контактная панель в стиле Liquid Glass |
 | [**Pop-Up**](#-mvweb-pop-up) | ![v1.0.7](https://img.shields.io/badge/v1.0.7-793ea4?style=flat-square) | Доступный попап с вызовом по шорткоду |
 | [**Sealant Calc**](#-mvweb-sealant-calc) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-793ea4?style=flat-square) | Калькулятор расхода герметика и клея |
 | [**Price Importer**](#-mvweb-price-importer) | ![v1.6.3](https://img.shields.io/badge/v1.6.3-793ea4?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
@@ -292,7 +292,7 @@
 > Плавающая контактная панель в стиле Liquid Glass с телефоном, мессенджерами и социальными сетями.
 
 <table>
-<tr><td><strong>Версия</strong></td><td>1.0.10</td></tr>
+<tr><td><strong>Версия</strong></td><td>1.0.11</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
 <tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-latest.zip"><strong>mvweb-contact-bar-latest.zip</strong></a></td></tr>
@@ -319,7 +319,8 @@
 
 | Версия | Скачать |
 |:-------|:--------|
-| 1.0.10 (последняя) | [mvweb-contact-bar-1.0.10.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.10.zip) |
+| 1.0.11 (последняя) | [mvweb-contact-bar-1.0.11.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.11.zip) |
+| 1.0.10 | [mvweb-contact-bar-1.0.10.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.10.zip) |
 | 1.0.9 | [mvweb-contact-bar-1.0.9.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.9.zip) |
 | 1.0.8 | [mvweb-contact-bar-1.0.8.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.8.zip) |
 | 1.0.7 | [mvweb-contact-bar-1.0.7.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.7.zip) |
