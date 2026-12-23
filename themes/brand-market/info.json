@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.54",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.54.zip",
+  "version": "1.1.55",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.55.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-22 15:01:23",
+  "last_updated": "2026-12-23 06:17:32",
   "sections": {
-    "changelog": "<p>В наборе значков появились животные.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Значки животных для блоков и меню: корова, лиса, медведь, сова, черепаха, бабочка и другие.\n</li></ul>"
+    "changelog": "<p>Выбор города и поиск по настройкам стали удобнее.</p>\n<h4>Добавлено</h4>\n<ul>\n<li>Вопрос «Ваш город?» можно показать тремя способами: карточкой внизу экрана, под кнопкой города или в верхней полосе.\n</li>\n<li>Настройщик подсказывает, если в часах работы филиала есть ошибка.\n</li></ul>\n<h4>Изменено</h4>\n<ul>\n<li>Новый вид вопроса «Ваш город?» с крупными кнопками, удобный с телефона.\n</li>\n<li>Поиск по настройкам находит нужное по вашим словам.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Статус работы филиала учитывает выходные и при короткой записи часов.\n</li>\n<li>Мелкие исправления.\n</li></ul>"
   }
 }
