@@ -1,7 +1,7 @@
 {
   "name": "mvweb-smart-search",
-  "version": "1.6.27",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-smart-search/mvweb-smart-search-1.6.27.zip",
+  "version": "1.6.28",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-smart-search/mvweb-smart-search-1.6.28.zip",
   "requires": "6.4",
   "tested": "7.2",
   "requires_php": "8.0",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-smart-search",
   "details_url": "https://mvweb.ru/plugins/mvweb-smart-search",
-  "last_updated": "2026-12-21 15:18:57",
+  "last_updated": "2026-12-23 14:51:45",
   "sections": {
-    "changelog": "<h4>Исправлено</h4>\n<ul>\n<li>Поиск по номеру модели больше не подмешивает чужие модели, у которых та же цифра стоит только внутри заводского кода в названии. Запрос «дисплей Redmi Note 7» показывает дисплеи для Note 7, а не для всех моделей с семёркой в коде.\n</li></ul>"
+    "changelog": "<h4>Изменено</h4>\n<ul>\n<li>Живой поиск меньше нагружает сайт: пока сервер готовит ответ (но не дольше 5 секунд), новые запросы от той же строки поиска не отправляются. Как только ответ пришёл, уходит последний набранный текст.\n</li>\n<li>Клавиша Escape закрывает список живого поиска и оставляет набранный текст в поле. Повторное нажатие очищает поле.\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Закрытый список живого поиска больше не открывается сам, когда приходит запоздавший ответ. Если вернуться в поле, поиск продолжится.\n</li>\n<li>Живой поиск работает на сайтах с простыми постоянными ссылками.\n</li>\n<li>После очистки поля программы чтения с экрана больше не сообщают, что поиск ещё идёт.\n</li></ul>"
   }
 }
