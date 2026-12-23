@@ -1,7 +1,7 @@
 {
   "name": "mvweb-contact-bar",
-  "version": "1.0.10",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.10.zip",
+  "version": "1.0.11",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-contact-bar/mvweb-contact-bar-1.0.11.zip",
   "requires": "6.4",
   "tested": "7.2",
   "requires_php": "8.0",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/plugins/mvweb-contact-bar",
   "details_url": "https://mvweb.ru/plugins/mvweb-contact-bar",
-  "last_updated": "2026-12-21 10:19:13",
+  "last_updated": "2026-12-23 18:16:58",
   "sections": {
-    "changelog": "<h4>Добавлено</h4>\n<ul>\n<li>Панель сообщает теме, сколько места занимает внизу экрана: тема Brand Market поднимает над панелью окно согласия на cookie, и они больше не перекрываются\n</li></ul>"
+    "changelog": "<h4>Изменено</h4>\n<ul>\n<li>Светлая панель становится тёмной, когда посетитель включает тёмную схему сайта в темах MVweb: подписи под кнопками остаются читаемыми\n</li></ul>\n<h4>Исправлено</h4>\n<ul>\n<li>Панель больше не выходит за края экрана на узких телефонах: кнопки сжимаются, а если их слишком много, панель прокручивается вбок\n</li>\n<li>В режиме загрузки «Отложенная» панель и окна выбора филиала не появлялись на сайте\n</li></ul>"
   }
 }
