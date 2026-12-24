@@ -1,7 +1,7 @@
 {
   "name": "brand-market",
-  "version": "1.1.59",
-  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.59.zip",
+  "version": "1.1.60",
+  "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/themes/brand-market/brand-market-1.1.60.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.2",
@@ -9,8 +9,8 @@
   "author_homepage": "https://mvweb.ru",
   "homepage": "https://mvweb.ru/themes/brand-market",
   "details_url": "https://vimv9.github.io/mvweb-updates/themes/brand-market/",
-  "last_updated": "2026-12-24 17:11:09",
+  "last_updated": "2026-12-24 17:23:08",
   "sections": {
-    "changelog": "<p>Названия групп товаров читаются легче, мелкие недочёты оформления исправлены.</p>\n<h4>Исправлено</h4>\n<ul>\n<li>Названия групп товаров читаются легче.\n</li>\n<li>Мелкие исправления.\n</li></ul>"
+    "changelog": "<p>Меню каталога в тёмной схеме снова читается по разделам.</p>\n<h4>Исправлено</h4>\n<ul>\n<li>В тёмной схеме в меню каталога снова видны разделы и подразделы.\n</li></ul>"
   }
 }
