@@ -3,7 +3,7 @@
   "version": "1.0.8",
   "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-data-export/mvweb-data-export-1.0.8.zip",
   "requires": "6.6",
-  "tested": "7.1.2",
+  "tested": "7.2",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",

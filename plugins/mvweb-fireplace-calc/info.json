@@ -3,7 +3,7 @@
   "version": "1.0.2",
   "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-fireplace-calc/mvweb-fireplace-calc-1.0.2.zip",
   "requires": "6.4",
-  "tested": "7.1.2",
+  "tested": "7.2",
   "requires_php": "8.0",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",

@@ -3,7 +3,7 @@
   "version": "1.0.2",
   "download_url": "https://raw.githubusercontent.com/ViMV9/mvweb-updates/main/plugins/mvweb-stock-labels/mvweb-stock-labels-1.0.2.zip",
   "requires": "7.0",
-  "tested": "7.1",
+  "tested": "7.2",
   "requires_php": "8.2",
   "author": "MVweb",
   "author_homepage": "https://mvweb.ru",

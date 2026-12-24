@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="#%EF%B8%8F-плагины"><img src="https://img.shields.io/badge/плагины-26-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Плагины"></a>
-  <a href="#-темы"><img src="https://img.shields.io/badge/темы-2-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Темы"></a>
+  <a href="#-темы"><img src="https://img.shields.io/badge/темы-1-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Темы"></a>
   <a href="https://mvweb.ru"><img src="https://img.shields.io/badge/сайт-mvweb.ru-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Сайт"></a>
   <img src="https://img.shields.io/badge/WordPress-проверено_7.2+-E6CB92?style=for-the-badge&labelColor=1C1E24&logo=wordpress&logoColor=E6CB92" alt="Проверено на WordPress 7.2+">
   <img src="https://img.shields.io/badge/PHP-проверено_8.3+-E6CB92?style=for-the-badge&labelColor=1C1E24&logo=php&logoColor=E6CB92" alt="Проверено на PHP 8.3+">
@@ -72,7 +72,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.1</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-related-posts/mvweb-related-posts-latest.zip"><strong>mvweb-related-posts-latest.zip</strong></a></td></tr>
 </table>
 
@@ -107,7 +107,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.3</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.5</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-memcached/mvweb-memcached-latest.zip"><strong>mvweb-memcached-latest.zip</strong></a></td></tr>
 </table>
 
@@ -199,7 +199,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.8</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.6+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-data-export/mvweb-data-export-latest.zip"><strong>mvweb-data-export-latest.zip</strong></a></td></tr>
 </table>
 
@@ -246,7 +246,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.1.2</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-child-pages/mvweb-child-pages-latest.zip"><strong>mvweb-child-pages-latest.zip</strong></a></td></tr>
 </table>
 
@@ -342,7 +342,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.7</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.0</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-pop-up/mvweb-pop-up-latest.zip"><strong>mvweb-pop-up-latest.zip</strong></a></td></tr>
 </table>
 
@@ -384,7 +384,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.1</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.0</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-sealant-calc/mvweb-sealant-calc-latest.zip"><strong>mvweb-sealant-calc-latest.zip</strong></a></td></tr>
 </table>
 
@@ -524,7 +524,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.1.3</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-build-calc/mvweb-build-calc-latest.zip"><strong>mvweb-build-calc-latest.zip</strong></a></td></tr>
 </table>
 
@@ -574,7 +574,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.2</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-fireplace-calc/mvweb-fireplace-calc-latest.zip"><strong>mvweb-fireplace-calc-latest.zip</strong></a></td></tr>
 </table>
 
@@ -666,7 +666,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.3</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-custom-functions/mvweb-custom-functions-latest.zip"><strong>mvweb-custom-functions-latest.zip</strong></a></td></tr>
 </table>
 
@@ -700,7 +700,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.4</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-gallery-wall/mvweb-gallery-wall-latest.zip"><strong>mvweb-gallery-wall-latest.zip</strong></a></td></tr>
 </table>
 
@@ -738,7 +738,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.1.2</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.6+ &bull; PHP 7.4+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.5</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-faq/mvweb-faq-latest.zip"><strong>mvweb-faq-latest.zip</strong></a></td></tr>
 </table>
 
@@ -877,7 +877,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.1.0</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.3</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-object-map/mvweb-object-map-latest.zip"><strong>mvweb-object-map-latest.zip</strong></a></td></tr>
 </table>
 
@@ -917,7 +917,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.2</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-reg-domain-filter/mvweb-reg-domain-filter-latest.zip"><strong>mvweb-reg-domain-filter-latest.zip</strong></a></td></tr>
 </table>
 
@@ -950,7 +950,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.6</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-local-business/mvweb-local-business-latest.zip"><strong>mvweb-local-business-latest.zip</strong></a></td></tr>
 </table>
 
@@ -987,7 +987,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.3.0</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.1+ &bull; WooCommerce — для уведомлений о заказах</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.5</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-telegram-hub/mvweb-telegram-hub-latest.zip"><strong>mvweb-telegram-hub-latest.zip</strong></a></td></tr>
 </table>
 
@@ -1031,7 +1031,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.2</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+ &bull; WooCommerce 11.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-stock-labels/mvweb-stock-labels-latest.zip"><strong>mvweb-stock-labels-latest.zip</strong></a></td></tr>
 </table>
 
@@ -1065,7 +1065,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.0</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-reviews/mvweb-reviews-latest.zip"><strong>mvweb-reviews-latest.zip</strong></a></td></tr>
 </table>
 
@@ -1097,7 +1097,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.4</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-media-control/mvweb-media-control-latest.zip"><strong>mvweb-media-control-latest.zip</strong></a></td></tr>
 </table>
 
@@ -1135,7 +1135,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.3</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+ &bull; WooCommerce 11.0+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.2</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-browser-push/mvweb-browser-push-latest.zip"><strong>mvweb-browser-push-latest.zip</strong></a></td></tr>
 </table>
 
@@ -1208,7 +1208,7 @@
 <table>
 <tr><td><strong>Версия</strong></td><td>1.0.1</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 7.0+ &bull; PHP 8.2+</td></tr>
-<tr><td><strong>Проверено до</strong></td><td>WordPress 7.1.5</td></tr>
+<tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-seo/mvweb-seo-latest.zip"><strong>mvweb-seo-latest.zip</strong></a></td></tr>
 </table>
 
