@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="#%EF%B8%8F-плагины"><img src="https://img.shields.io/badge/плагины-26-793ea4?style=for-the-badge" alt="Плагины"></a>
-  <a href="#-темы"><img src="https://img.shields.io/badge/темы-2-793ea4?style=for-the-badge" alt="Темы"></a>
-  <a href="https://mvweb.ru"><img src="https://img.shields.io/badge/сайт-mvweb.ru-14161b?style=for-the-badge" alt="Сайт"></a>
-  <img src="https://img.shields.io/badge/WordPress-проверено_7.1+-21759b?style=for-the-badge&logo=wordpress&logoColor=white" alt="Проверено на WordPress 7.1+">
-  <img src="https://img.shields.io/badge/PHP-проверено_8.3+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="Проверено на PHP 8.3+">
-  <img src="https://img.shields.io/badge/лицензия-GPL--2.0+-green?style=for-the-badge" alt="GPL-2.0+">
+  <a href="#%EF%B8%8F-плагины"><img src="https://img.shields.io/badge/плагины-26-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Плагины"></a>
+  <a href="#-темы"><img src="https://img.shields.io/badge/темы-2-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Темы"></a>
+  <a href="https://mvweb.ru"><img src="https://img.shields.io/badge/сайт-mvweb.ru-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="Сайт"></a>
+  <img src="https://img.shields.io/badge/WordPress-проверено_7.2+-E6CB92?style=for-the-badge&labelColor=1C1E24&logo=wordpress&logoColor=E6CB92" alt="Проверено на WordPress 7.2+">
+  <img src="https://img.shields.io/badge/PHP-проверено_8.3+-E6CB92?style=for-the-badge&labelColor=1C1E24&logo=php&logoColor=E6CB92" alt="Проверено на PHP 8.3+">
+  <img src="https://img.shields.io/badge/лицензия-GPL--2.0+-E6CB92?style=for-the-badge&labelColor=1C1E24" alt="GPL-2.0+">
 </p>
 
 ---
@@ -29,39 +29,39 @@
 
 | Плагин | Версия | Описание |
 |:-------|:------:|:---------|
-| [**Related Posts**](#-mvweb-related-posts) | ![v1.0.0](https://img.shields.io/badge/v1.0.0-793ea4?style=flat-square) | Похожие записи со взвешенным подбором и микроразметкой |
-| [**Memcached**](#-mvweb-memcached) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-793ea4?style=flat-square) | Кеш объектов Memcached: проверка, подключение и включение одной кнопкой |
-| [**Price Table**](#-mvweb-price-table) | ![v1.3.2](https://img.shields.io/badge/v1.3.2-793ea4?style=flat-square) | Прайс-калькулятор с интеграцией Google Sheets и Яндекс Диска |
-| [**Data Export**](#-mvweb-data-export) | ![v1.0.8](https://img.shields.io/badge/v1.0.8-793ea4?style=flat-square) | Экспорт записей, страниц, CPT и WooCommerce в CSV/TXT + прайс-лист для клиентов |
-| [**Child Pages**](#-mvweb-child-pages) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-793ea4?style=flat-square) | Вывод дочерних страниц по шорткоду |
-| [**Contact Bar**](#-mvweb-contact-bar) | ![v1.0.11](https://img.shields.io/badge/v1.0.11-793ea4?style=flat-square) | Плавающая контактная панель в стиле Liquid Glass |
-| [**Pop-Up**](#-mvweb-pop-up) | ![v1.0.7](https://img.shields.io/badge/v1.0.7-793ea4?style=flat-square) | Доступный попап с вызовом по шорткоду |
-| [**Sealant Calc**](#-mvweb-sealant-calc) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-793ea4?style=flat-square) | Калькулятор расхода герметика и клея |
-| [**Price Importer**](#-mvweb-price-importer) | ![v1.6.3](https://img.shields.io/badge/v1.6.3-793ea4?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
-| [**Build Calc**](#-mvweb-build-calc) | ![v1.1.3](https://img.shields.io/badge/v1.1.3-793ea4?style=flat-square) | Библиотека строительных калькуляторов по шорткоду |
-| [**Fireplace Calc**](#-mvweb-fireplace-calc) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-793ea4?style=flat-square) | Библиотека калькуляторов для каминов, печей, дымоходов и барбекю по шорткоду |
-| [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.9](https://img.shields.io/badge/v1.1.9-793ea4?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
-| [**Custom Functions**](#-mvweb-custom-functions) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-793ea4?style=flat-square) | Выполнение пользовательского PHP-кода из админки с проверкой синтаксиса и защитой от ошибок |
-| [**Gallery Wall**](#-mvweb-gallery-wall) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-793ea4?style=flat-square) | Фотогалерея с макетами «сетка», «кирпичная кладка», «выравнивание», «бегущая лента» и лайтбоксом |
-| [**FAQ**](#-mvweb-faq) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-793ea4?style=flat-square) | Блоки «вопрос-ответ» с микроразметкой Schema.org из классического редактора |
-| [**Smart Search**](#-mvweb-smart-search) | ![v1.6.29](https://img.shields.io/badge/v1.6.29-793ea4?style=flat-square) | Единый поиск по сайту: живая выпадашка по товарам, записям и страницам, WooCommerce, морфология, аналитика |
-| [**Object Map**](#-mvweb-object-map) | ![v1.1.0](https://img.shields.io/badge/v1.1.0-793ea4?style=flat-square) | Каталог объектов на интерактивной карте Яндекса: метки, кластеры, фильтр, карточки с фото и характеристиками |
-| [**Registration Domain Filter**](#-mvweb-registration-domain-filter) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-793ea4?style=flat-square) | Ограничение регистрации по доменной зоне e-mail: белый список разрешённых зон |
-| [**Telegram Hub**](#-mvweb-telegram-hub) | ![v1.3.0](https://img.shields.io/badge/v1.3.0-793ea4?style=flat-square) | Сайт и Telegram: уведомления о заказах команде и покупателю, новые записи в канал, вход через Telegram |
-| [**Local Business**](#-mvweb-local-business) | ![v1.0.6](https://img.shields.io/badge/v1.0.6-793ea4?style=flat-square) | Разметка Schema.org LocalBusiness для Google и Яндекса: адрес, часы, встраивание в граф Yoast/Rank Math без дублей, сканер главной |
-| [**Stock Labels**](#-mvweb-stock-labels) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-793ea4?style=flat-square) | Остаток WooCommerce словами вместо цифры: «Мало», «Достаточно», «Много» с настраиваемыми диапазонами и цветом |
-| [**Reviews**](#-mvweb-reviews) | ![v1.0.0](https://img.shields.io/badge/v1.0.0-793ea4?style=flat-square) | Отзывы клиентов с модерацией, четырьмя раскладками вывода, формой приёма и разметкой JSON-LD |
-| [**Media Control**](#-mvweb-media-control) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-793ea4?style=flat-square) | Контроль медиатеки: лишние размеры, WebP, очистка старых файлов и поиск неиспользуемых картинок |
-| [**Browser Push**](#-mvweb-browser-push) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-793ea4?style=flat-square) | Push-уведомления сотрудникам магазина о новых заказах WooCommerce прямо в браузере |
-| [**Backup**](#-mvweb-backup) | ![v1.2.1](https://img.shields.io/badge/v1.2.1-793ea4?style=flat-square) | Бэкап сайта на Яндекс.Диск или в приватный репозиторий GitHub и восстановление из админки |
-| [**SEO**](#-mvweb-seo) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-793ea4?style=flat-square) | SEO-плагин: заголовки и описания, индексация, соцсети, разметка, карта сайта, крошки, редиректы, IndexNow, перенос из Yoast SEO |
+| [**Related Posts**](#-mvweb-related-posts) | ![v1.0.0](https://img.shields.io/badge/v1.0.0-E6CB92?style=flat-square) | Похожие записи со взвешенным подбором и микроразметкой |
+| [**Memcached**](#-mvweb-memcached) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-E6CB92?style=flat-square) | Кеш объектов Memcached: проверка, подключение и включение одной кнопкой |
+| [**Price Table**](#-mvweb-price-table) | ![v1.3.2](https://img.shields.io/badge/v1.3.2-E6CB92?style=flat-square) | Прайс-калькулятор с интеграцией Google Sheets и Яндекс Диска |
+| [**Data Export**](#-mvweb-data-export) | ![v1.0.8](https://img.shields.io/badge/v1.0.8-E6CB92?style=flat-square) | Экспорт записей, страниц, CPT и WooCommerce в CSV/TXT + прайс-лист для клиентов |
+| [**Child Pages**](#-mvweb-child-pages) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-E6CB92?style=flat-square) | Вывод дочерних страниц по шорткоду |
+| [**Contact Bar**](#-mvweb-contact-bar) | ![v1.0.11](https://img.shields.io/badge/v1.0.11-E6CB92?style=flat-square) | Плавающая контактная панель в стиле Liquid Glass |
+| [**Pop-Up**](#-mvweb-pop-up) | ![v1.0.7](https://img.shields.io/badge/v1.0.7-E6CB92?style=flat-square) | Доступный попап с вызовом по шорткоду |
+| [**Sealant Calc**](#-mvweb-sealant-calc) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-E6CB92?style=flat-square) | Калькулятор расхода герметика и клея |
+| [**Price Importer**](#-mvweb-price-importer) | ![v1.6.3](https://img.shields.io/badge/v1.6.3-E6CB92?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
+| [**Build Calc**](#-mvweb-build-calc) | ![v1.1.3](https://img.shields.io/badge/v1.1.3-E6CB92?style=flat-square) | Библиотека строительных калькуляторов по шорткоду |
+| [**Fireplace Calc**](#-mvweb-fireplace-calc) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-E6CB92?style=flat-square) | Библиотека калькуляторов для каминов, печей, дымоходов и барбекю по шорткоду |
+| [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.9](https://img.shields.io/badge/v1.1.9-E6CB92?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
+| [**Custom Functions**](#-mvweb-custom-functions) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-E6CB92?style=flat-square) | Выполнение пользовательского PHP-кода из админки с проверкой синтаксиса и защитой от ошибок |
+| [**Gallery Wall**](#-mvweb-gallery-wall) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-E6CB92?style=flat-square) | Фотогалерея с макетами «сетка», «кирпичная кладка», «выравнивание», «бегущая лента» и лайтбоксом |
+| [**FAQ**](#-mvweb-faq) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-E6CB92?style=flat-square) | Блоки «вопрос-ответ» с микроразметкой Schema.org из классического редактора |
+| [**Smart Search**](#-mvweb-smart-search) | ![v1.6.29](https://img.shields.io/badge/v1.6.29-E6CB92?style=flat-square) | Единый поиск по сайту: живая выпадашка по товарам, записям и страницам, WooCommerce, морфология, аналитика |
+| [**Object Map**](#-mvweb-object-map) | ![v1.1.0](https://img.shields.io/badge/v1.1.0-E6CB92?style=flat-square) | Каталог объектов на интерактивной карте Яндекса: метки, кластеры, фильтр, карточки с фото и характеристиками |
+| [**Registration Domain Filter**](#-mvweb-registration-domain-filter) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-E6CB92?style=flat-square) | Ограничение регистрации по доменной зоне e-mail: белый список разрешённых зон |
+| [**Telegram Hub**](#-mvweb-telegram-hub) | ![v1.3.0](https://img.shields.io/badge/v1.3.0-E6CB92?style=flat-square) | Сайт и Telegram: уведомления о заказах команде и покупателю, новые записи в канал, вход через Telegram |
+| [**Local Business**](#-mvweb-local-business) | ![v1.0.6](https://img.shields.io/badge/v1.0.6-E6CB92?style=flat-square) | Разметка Schema.org LocalBusiness для Google и Яндекса: адрес, часы, встраивание в граф Yoast/Rank Math без дублей, сканер главной |
+| [**Stock Labels**](#-mvweb-stock-labels) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-E6CB92?style=flat-square) | Остаток WooCommerce словами вместо цифры: «Мало», «Достаточно», «Много» с настраиваемыми диапазонами и цветом |
+| [**Reviews**](#-mvweb-reviews) | ![v1.0.0](https://img.shields.io/badge/v1.0.0-E6CB92?style=flat-square) | Отзывы клиентов с модерацией, четырьмя раскладками вывода, формой приёма и разметкой JSON-LD |
+| [**Media Control**](#-mvweb-media-control) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-E6CB92?style=flat-square) | Контроль медиатеки: лишние размеры, WebP, очистка старых файлов и поиск неиспользуемых картинок |
+| [**Browser Push**](#-mvweb-browser-push) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-E6CB92?style=flat-square) | Push-уведомления сотрудникам магазина о новых заказах WooCommerce прямо в браузере |
+| [**Backup**](#-mvweb-backup) | ![v1.2.1](https://img.shields.io/badge/v1.2.1-E6CB92?style=flat-square) | Бэкап сайта на Яндекс.Диск или в приватный репозиторий GitHub и восстановление из админки |
+| [**SEO**](#-mvweb-seo) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-E6CB92?style=flat-square) | SEO-плагин: заголовки и описания, индексация, соцсети, разметка, карта сайта, крошки, редиректы, IndexNow, перенос из Yoast SEO |
 
 
 ## &#127912; Темы
 
 | Тема | Версия | Описание |
 |:-----|:------:|:---------|
-| [**Brand Market**](#-brand-market) | ![v1.1.58](https://img.shields.io/badge/v1.1.58-793ea4?style=flat-square) | Светлая фотографичная тема для небольшого интернет-магазина: конструктор страниц, каталог, корзина и личный кабинет |
+| [**Brand Market**](#-brand-market) | ![v1.1.58](https://img.shields.io/badge/v1.1.58-E6CB92?style=flat-square) | Светлая фотографичная тема для небольшого интернет-магазина: конструктор страниц, каталог, корзина и личный кабинет |
 
 ---
 
