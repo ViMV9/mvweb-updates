@@ -37,7 +37,7 @@
 | [**Contact Bar**](#-mvweb-contact-bar) | ![v1.0.11](https://img.shields.io/badge/v1.0.11-E6CB92?style=flat-square) | Плавающая контактная панель в стиле Liquid Glass |
 | [**Pop-Up**](#-mvweb-pop-up) | ![v1.0.7](https://img.shields.io/badge/v1.0.7-E6CB92?style=flat-square) | Доступный попап с вызовом по шорткоду |
 | [**Sealant Calc**](#-mvweb-sealant-calc) | ![v1.0.1](https://img.shields.io/badge/v1.0.1-E6CB92?style=flat-square) | Калькулятор расхода герметика и клея |
-| [**Price Importer**](#-mvweb-price-importer) | ![v1.6.3](https://img.shields.io/badge/v1.6.3-E6CB92?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
+| [**Price Importer**](#-mvweb-price-importer) | ![v1.6.4](https://img.shields.io/badge/v1.6.4-E6CB92?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
 | [**Build Calc**](#-mvweb-build-calc) | ![v1.1.3](https://img.shields.io/badge/v1.1.3-E6CB92?style=flat-square) | Библиотека строительных калькуляторов по шорткоду |
 | [**Fireplace Calc**](#-mvweb-fireplace-calc) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-E6CB92?style=flat-square) | Библиотека калькуляторов для каминов, печей, дымоходов и барбекю по шорткоду |
 | [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.9](https://img.shields.io/badge/v1.1.9-E6CB92?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
@@ -420,7 +420,7 @@
 > Импорт каталога товаров WooCommerce из прайс-листов CSV / YML / XLSX / XLS или из складской системы по API, с поддержкой мультискладов, обновлением остатков по расписанию и генерацией YML-фидов для Яндекс.Маркета.
 
 <table>
-<tr><td><strong>Версия</strong></td><td>1.6.3</td></tr>
+<tr><td><strong>Версия</strong></td><td>1.6.4</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+ &bull; WooCommerce</td></tr>
 <tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-latest.zip"><strong>mvweb-price-importer-latest.zip</strong></a></td></tr>
@@ -444,7 +444,7 @@
 - **Защита от изменений** &mdash; ETag/Last-Modified detection пропускает скачивание, если источник не менялся
 - **Планировщик** &mdash; WP-Cron с интервалами (час, 6ч, 12ч, день), CLI runner и REST endpoint `POST /wp-json/mvweb-pi/v1/run-import`
 - **Возобновление** &mdash; checkpoint/resume при прерывании импорта; wall-clock budget для веб-cron
-- **YML-фиды** &mdash; генерация общего фида + per-warehouse фидов через `XMLWriter` (memory-efficient); фиды можно закрыть секретным ключом в адресе
+- **YML-фиды** &mdash; генерация общего фида + per-warehouse фидов через `XMLWriter` (memory-efficient); фиды можно закрыть секретным ключом в адресе; оптовые цены выгружаются только в закрытые фиды
 - **Фронтенд** &mdash; per-warehouse остатки на карточке товара и в админке заказа
 - **Логи** &mdash; JSONL-логгер с ротацией (10 MB / 30 дней), пагинированный просмотр в админке
 - **Безопасность** &mdash; SSRF-защита (IP allowlist + DNS rebinding), XLSX ZIP-bomb guard, XXE-disabled XML
@@ -455,7 +455,8 @@
 
 | Версия | Скачать |
 |:-------|:--------|
-| 1.6.3 (последняя) | [mvweb-price-importer-1.6.3.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.3.zip) |
+| 1.6.4 (последняя) | [mvweb-price-importer-1.6.4.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.4.zip) |
+| 1.6.3 | [mvweb-price-importer-1.6.3.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.3.zip) |
 | 1.6.2 | [mvweb-price-importer-1.6.2.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.2.zip) |
 | 1.6.1 | [mvweb-price-importer-1.6.1.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.1.zip) |
 | 1.6.0 | [mvweb-price-importer-1.6.0.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-price-importer/mvweb-price-importer-1.6.0.zip) |
