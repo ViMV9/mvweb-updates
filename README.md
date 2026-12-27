@@ -40,7 +40,7 @@
 | [**Price Importer**](#-mvweb-price-importer) | ![v1.6.6](https://img.shields.io/badge/v1.6.6-E6CB92?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
 | [**Build Calc**](#-mvweb-build-calc) | ![v1.1.3](https://img.shields.io/badge/v1.1.3-E6CB92?style=flat-square) | Библиотека строительных калькуляторов по шорткоду |
 | [**Fireplace Calc**](#-mvweb-fireplace-calc) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-E6CB92?style=flat-square) | Библиотека калькуляторов для каминов, печей, дымоходов и барбекю по шорткоду |
-| [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.10](https://img.shields.io/badge/v1.1.10-E6CB92?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
+| [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.11](https://img.shields.io/badge/v1.1.11-E6CB92?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
 | [**Custom Functions**](#-mvweb-custom-functions) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-E6CB92?style=flat-square) | Выполнение пользовательского PHP-кода из админки с проверкой синтаксиса и защитой от ошибок |
 | [**Gallery Wall**](#-mvweb-gallery-wall) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-E6CB92?style=flat-square) | Фотогалерея с макетами «сетка», «кирпичная кладка», «выравнивание», «бегущая лента» и лайтбоксом |
 | [**FAQ**](#-mvweb-faq) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-E6CB92?style=flat-square) | Блоки «вопрос-ответ» с микроразметкой Schema.org из классического редактора |
@@ -611,7 +611,7 @@
 > Модульный оптимизатор WordPress: 11 функциональных вкладок чистки `<head>`, SEO, безопасности, производительности, порога индексации и режима обслуживания.
 
 <table>
-<tr><td><strong>Версия</strong></td><td>1.1.10</td></tr>
+<tr><td><strong>Версия</strong></td><td>1.1.11</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
 <tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-latest.zip"><strong>mvweb-site-optimizer-latest.zip</strong></a></td></tr>
@@ -638,7 +638,8 @@
 
 | Версия | Скачать |
 |:-------|:--------|
-| 1.1.10 (последняя) | [mvweb-site-optimizer-1.1.10.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.10.zip) |
+| 1.1.11 (последняя) | [mvweb-site-optimizer-1.1.11.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.11.zip) |
+| 1.1.10 | [mvweb-site-optimizer-1.1.10.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.10.zip) |
 | 1.1.9 | [mvweb-site-optimizer-1.1.9.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.9.zip) |
 | 1.1.8 | [mvweb-site-optimizer-1.1.8.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.8.zip) |
 | 1.1.7 | [mvweb-site-optimizer-1.1.7.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.7.zip) |
