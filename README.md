@@ -40,7 +40,7 @@
 | [**Price Importer**](#-mvweb-price-importer) | ![v1.6.6](https://img.shields.io/badge/v1.6.6-E6CB92?style=flat-square) | Импорт каталога WooCommerce из прайс-листа или складской системы |
 | [**Build Calc**](#-mvweb-build-calc) | ![v1.1.3](https://img.shields.io/badge/v1.1.3-E6CB92?style=flat-square) | Библиотека строительных калькуляторов по шорткоду |
 | [**Fireplace Calc**](#-mvweb-fireplace-calc) | ![v1.0.2](https://img.shields.io/badge/v1.0.2-E6CB92?style=flat-square) | Библиотека калькуляторов для каминов, печей, дымоходов и барбекю по шорткоду |
-| [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.11](https://img.shields.io/badge/v1.1.11-E6CB92?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
+| [**Site Optimizer**](#-mvweb-site-optimizer) | ![v1.1.12](https://img.shields.io/badge/v1.1.12-E6CB92?style=flat-square) | Модульный оптимизатор WordPress: head/body cleanup, SEO, безопасность, performance, maintenance |
 | [**Custom Functions**](#-mvweb-custom-functions) | ![v1.0.3](https://img.shields.io/badge/v1.0.3-E6CB92?style=flat-square) | Выполнение пользовательского PHP-кода из админки с проверкой синтаксиса и защитой от ошибок |
 | [**Gallery Wall**](#-mvweb-gallery-wall) | ![v1.0.4](https://img.shields.io/badge/v1.0.4-E6CB92?style=flat-square) | Фотогалерея с макетами «сетка», «кирпичная кладка», «выравнивание», «бегущая лента» и лайтбоксом |
 | [**FAQ**](#-mvweb-faq) | ![v1.1.2](https://img.shields.io/badge/v1.1.2-E6CB92?style=flat-square) | Блоки «вопрос-ответ» с микроразметкой Schema.org из классического редактора |
@@ -611,7 +611,7 @@
 > Модульный оптимизатор WordPress: 11 функциональных вкладок чистки `<head>`, SEO, безопасности, производительности, порога индексации и режима обслуживания.
 
 <table>
-<tr><td><strong>Версия</strong></td><td>1.1.11</td></tr>
+<tr><td><strong>Версия</strong></td><td>1.1.12</td></tr>
 <tr><td><strong>Требования</strong></td><td>WordPress 6.4+ &bull; PHP 8.0+</td></tr>
 <tr><td><strong>Проверено до</strong></td><td>WordPress 7.2</td></tr>
 <tr><td><strong>Скачать</strong></td><td><a href="https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-latest.zip"><strong>mvweb-site-optimizer-latest.zip</strong></a></td></tr>
@@ -622,7 +622,7 @@
 - **Чистка фронтенда** &mdash; эмодзи, jQuery Migrate, recent comments style, минификация HTML
 - **SEO-помощники** &mdash; noindex для пагинации, кастомный robots.txt, авто-alt для картинок, интеграция с Yoast SEO
 - **Защита от дублей** &mdash; редирект 301 для пагинации записей, страниц вложений, архивов автора/даты/тега, защита от `?author=N`
-- **Безопасность** &mdash; блокировка REST API для гостей с whitelist маршрутов, закрытие каталога WooCommerce от выгрузки через REST, скрытие `wp-login.php` на произвольный URL, лимит попыток входа с журналом IP, принудительный HTTPS
+- **Безопасность** &mdash; блокировка REST API для гостей с whitelist маршрутов, закрытие каталога WooCommerce от выгрузки через REST, скрытие `wp-login.php` на произвольный URL, лимит попыток входа с журналом IP, закрытие служебных файлов (справка WordPress, журналы ошибок, дампы базы, копии `wp-config.php`), принудительный HTTPS
 - **Модули ядра** &mdash; отключение комментариев (5 подопций), Gutenberg, классические виджеты, Gravatar (локальный плейсхолдер), RSS-фиды, admin bar
 - **Расширенные настройки** &mdash; кастомные сниппеты в `<head>`/`<body>`, нейтральные ошибки логина, cookie-баннер (152-ФЗ), отключение ревизий или лимит, заголовки `Last-Modified` / `If-Modified-Since` с поддержкой 304, passive event listeners, удаление `?ver=` у CSS/JS, обновление превью настройщика темы только по кнопке, профиль пользователя по вкладкам
 - **Менеджер редиректов** &mdash; 301/302 с режимами exact и regex, AJAX add/update/delete/toggle
@@ -630,15 +630,16 @@
 - **Порог индексации** &mdash; недозаполненные товары и категории WooCommerce не попадают в индекс и sitemap, пока их не дозаполнят; режим предпросмотра, работа с Yoast SEO, Rank Math, All in One SEO и без SEO-плагина
 - **Режим обслуживания** &mdash; HTTP 503 + кастомная страница + Retry-After + whitelist IP для тестирования
 - **Аварийное отключение** &mdash; константа `MVWEB_SO_DISABLE` в `wp-config.php` отключает плагин без захода в админку
-- **Встроенная справка** &mdash; вкладка Help с Quick Start и FAQ (18 вопросов)
-- **Мультиязычность** &mdash; английский и русский (i18n ready, 571 строка)
+- **Встроенная справка** &mdash; вкладка Help с Quick Start и FAQ (вопросов: 20)
+- **Мультиязычность** &mdash; английский и русский (i18n ready, 606 строк)
 
 <details>
 <summary><strong>Все релизы</strong></summary>
 
 | Версия | Скачать |
 |:-------|:--------|
-| 1.1.11 (последняя) | [mvweb-site-optimizer-1.1.11.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.11.zip) |
+| 1.1.12 (последняя) | [mvweb-site-optimizer-1.1.12.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.12.zip) |
+| 1.1.11 | [mvweb-site-optimizer-1.1.11.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.11.zip) |
 | 1.1.10 | [mvweb-site-optimizer-1.1.10.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.10.zip) |
 | 1.1.9 | [mvweb-site-optimizer-1.1.9.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.9.zip) |
 | 1.1.8 | [mvweb-site-optimizer-1.1.8.zip](https://github.com/ViMV9/mvweb-updates/raw/main/plugins/mvweb-site-optimizer/mvweb-site-optimizer-1.1.8.zip) |
